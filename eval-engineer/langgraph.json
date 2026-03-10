@@ -1,0 +1,15 @@
+{
+  "dependencies": [
+    "langchain",
+    "langchain-openai",
+    "langgraph",
+    "langchain-mcp-adapters",
+    "mcp",
+    "python-dotenv",
+    "."
+  ],
+  "graphs": {
+    "eval_engineer": "./graph.py:graph"
+  },
+  "env": "../Agent/.env"
+}
